@@ -64,7 +64,7 @@
   /* ---------- header ---------- */
   header{
     position:sticky; top:0; z-index:50;
-    background:rgba(5,11,24,.97);
+    background:#050b18;
     border-bottom:1px solid var(--line);
   }
   .nav{display:flex; align-items:center; gap:18px; min-height:62px}
@@ -112,9 +112,9 @@
   /* ---------- sliders (9:16 hero + 16:9 showreel) ---------- */
   .vslider{--slide-w:min(220px,54vw); position:relative; overflow:clip}
   .vslider.big{--slide-w:min(250px,62vw); max-width:860px; margin:0 auto}
-  .vstage{position:relative; height:calc(var(--slide-w)*16/9 + 30px); touch-action:pan-y}
+  .vstage{position:relative; height:calc(var(--slide-w)*16/9 + 44px); touch-action:pan-y}
   .vslide{
-    position:absolute; top:24px; left:50%; width:var(--slide-w); aspect-ratio:9/16;
+    position:absolute; top:38px; left:50%; width:var(--slide-w); aspect-ratio:9/16;
     border-radius:28px; overflow:hidden; cursor:pointer;
     border:2px solid rgba(94,178,255,.35); background:linear-gradient(160deg,#12345e,#071426);
     transition:transform .55s ease, opacity .55s ease; will-change:transform;
@@ -244,7 +244,7 @@
     background:rgba(34,195,238,.09); border:1.5px solid var(--line2); border-radius:18px;
   }
   .avatar-banner b{display:block; font-size:clamp(1.15rem,3.6vw,1.45rem); line-height:1.25; color:var(--text)}
-  .avatar-banner b .accent{white-space:nowrap}
+  .avatar-banner b .accent{display:inline;white-space:nowrap;font-size:1.12em;font-weight:900}
   .avatar-banner span{display:block; color:var(--muted); font-weight:600; margin-top:7px; font-size:.96rem}
 
   /* ---------- industries / terms ---------- */
@@ -388,7 +388,7 @@
   .mobile-bar{
     display:none; position:fixed; left:0; right:0; bottom:0; z-index:59; gap:10px;
     padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
-    background:rgba(5,11,24,.97);
+    background:#050b18;
     border-top:1px solid var(--line);
   }
   .mobile-bar .btn{flex:1; min-height:52px; padding:12px 10px; font-size:.96rem}
@@ -548,7 +548,7 @@
     <div class="hero-grid">
       <div>
         <span class="hero-badge"><i></i> AI UGC Ads + Pro Raw Video Editing</span>
-        <h1><span class="accent">Scroll-stopping</span> video ads for your brand — no shoot needed.</h1>
+        <h1><span class="accent">Scroll-stopping</span>  video ads for your brand — no shoot needed.</h1>
         <p class="hero-sub">
           Create <strong>photorealistic AI UGC ads</strong> or send us your <strong>raw mobile/camera clips</strong> —
           we will turn them into a high-retention reel with dynamic B-rolls, captions, and sound design.
@@ -610,7 +610,7 @@
   <section id="services" aria-labelledby="services-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="services-h">All studio <span class="accent">services</span></h2>
+        <h2 id="services-h">All studio&nbsp;<span class="accent">services</span></h2>
         <p>No camera, no model, no shoot to worry about. Tell us your product and idea, and we will make the video — from AI ads to thumbnails, everything in one studio.</p>
       </div>
       <div class="services">
@@ -637,7 +637,7 @@
       </div>
 
       <div class="extra-head">
-        <h3>More <span class="accent">extra services</span></h3>
+        <h3>More&nbsp;<span class="accent">extra services</span></h3>
         <p>These services are available too. Pricing depends on the work involved, so <b style="color:var(--text)">the price will be confirmed on WhatsApp</b> — talk to us first, then decide.</p>
       </div>
       <div class="extra-services">
@@ -684,7 +684,7 @@
   <section aria-labelledby="industries-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="industries-h">Videos We Make for <span class="accent">Every Business</span></h2>
+        <h2 id="industries-h">Videos We Make for&nbsp;<span class="accent">Every Business</span></h2>
         <p>There is a ready AI character for every category — if your business is listed here, getting your video made is even easier.</p>
       </div>
       <div class="industries">
@@ -731,7 +731,7 @@
   <section id="work" aria-labelledby="showreel-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="showreel-h">Featured Widescreen Film <span class="accent">(16:9)</span></h2>
+        <h2 id="showreel-h">Featured Widescreen Film&nbsp;<span class="accent">(16:9)</span></h2>
         <p>Our one widescreen showreel, kept separate in its full 16:9 frame. It plays muted here — tap it and it rises up big with sound.</p>
       </div>
       <div class="wide-single" id="featuredWide" role="button" tabindex="0" data-title="Featured Showreel" aria-label="Featured Showreel (16:9) — tap to watch big with sound">
@@ -746,7 +746,7 @@
   <section aria-labelledby="reels-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="reels-h">More Vertical Reels <span class="accent">(9:16)</span></h2>
+        <h2 id="reels-h">More Vertical Reels&nbsp;<span class="accent">(9:16)</span></h2>
         <p>Eight more sample reels in a slider — including our two new studio promos. They slide automatically; swipe or use the arrows, and tap any reel to watch it big with sound.</p>
       </div>
       <div class="vslider big" id="reelsSlider" aria-roledescription="carousel" aria-label="More vertical reels">
@@ -805,11 +805,11 @@
   <section id="characters" aria-labelledby="chars-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="chars-h">Choose Your <span class="accent">AI Character</span></h2>
+        <h2 id="chars-h">Choose Your&nbsp;<span class="accent">AI Character</span></h2>
         <p>These 18 are just samples — tap any character to see a larger preview and select it for your package.</p>
       </div>
       <div class="avatar-banner" role="note">
-        <b>These are just samples — we have <span class="accent">1000+ AI avatars</span> for your brand.</b>
+        <b>These are just samples — we have&nbsp;<span class="accent">1000+ AI avatars</span> for your brand.</b>
         <span>Tell us your business and audience, and we will pick the perfect face for your video.</span>
       </div>
       <div class="filters" role="group" aria-label="Character filter">
@@ -853,7 +853,7 @@
       </div>
       <div class="plans">
         <article class="plan">
-          <span class="plan-tag">SAVE 30%</span>
+          <span class="plan-tag">SAVE 33%</span>
           <h3>15 Reels Monthly Offer</h3>
           <div class="price-row"><span class="price-old">₹17,999</span><span class="price">₹11,999</span><span class="per">/ month</span></div>
           <p class="per-reel">That is just ₹800 per reel</p>
@@ -975,7 +975,7 @@
   <section id="faq" aria-labelledby="faq-h">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="faq-h">Frequently Asked <span class="accent">Questions</span></h2>
+        <h2 id="faq-h">Frequently Asked&nbsp;<span class="accent">Questions</span></h2>
         <p>All the common questions before ordering, answered clearly.</p>
       </div>
       <div class="faq">
@@ -1708,11 +1708,11 @@
     if(chosen().length) errorEl.classList.remove("show");
     return total;
   }
-  optInputs.forEach(function(input){
+  var packageValues=["raw1","raw3","plan15","plan30","ugc1","ugc3"];optInputs.forEach(function(input){
     input.addEventListener("change", function(){
-      if(input.checked && input.getAttribute("data-monthly")){
+      if(input.checked && packageValues.indexOf(input.value)!==-1){
         optInputs.forEach(function(o){
-          if(o !== input && o.getAttribute("data-monthly")) o.checked = false;
+          if(o !== input && packageValues.indexOf(o.value) !== -1) o.checked = false;
         });
       }
       updateTotal();
@@ -1726,7 +1726,7 @@
       var plan = btn.getAttribute("data-plan");
       optInputs.forEach(function(i){
         if(i.value === plan) i.checked = true;
-        else if(i.getAttribute("data-monthly")) i.checked = false;
+        else if(packageValues.indexOf(i.value) !== -1) i.checked = false;
       });
       updateTotal();
       var box = document.getElementById("builderBox");
